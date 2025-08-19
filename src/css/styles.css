@@ -1,0 +1,98 @@
+@import url(./normalize.css);
+
+/* IMPORTACION DE FUENTES E ICONOS */
+
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Fjalla+One&display=swap');
+@import url(./normalize.css);
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+
+/* VARIABLES QUE UTILIZAREMOS EN EL CSS */
+
+:root {
+    --black: #000;
+    --gris-textos: #B0B0B0;
+    --gris-titulos: #8A8D91;
+    --fuente-titulos: "Fjalla One", sans-serif;
+    --fuente-textos: "Figtree", sans-serif;
+    
+
+
+
+}
+
+body{
+    background-color: var(--black);
+}
+
+/* Estilos header y nav */
+
+header {
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* position: fixed; */
+    width: 100%;
+    /* z-index: 5; */
+   
+}
+
+.navegacion {
+    display: flex;
+    gap: 50px;
+    margin: 12px;
+
+}
+
+.navegacion a {
+    color: var(--gris-textos);
+    text-decoration: none;
+    font-size: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    margin-right: 3rem;
+    font-family: var(--fuente-titulos);
+}
+
+#logo-header{
+    max-width: 15%;
+    margin-left: 10rem;
+}
+
+.principal{
+    display: flex;
+  justify-content: center; /* centra horizontal */
+  align-items: center;     /* centra vertical */
+  min-height: 100vh;       /* ocupa toda la altura de la ventana */
+  text-align: center;      /* centra el texto dentro del bloque */
+
+}
+
+
+
+h1{
+    /* font-family: var(--fuente-titulos); */
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-size: 4.5rem;
+    color: var(--gris-titulos);
+    text-align:right;
+
+}
+
+#imagen-principal{
+    width: 40%;
+}
+
+h3{
+    font-family: var(--fuente-textos);
+    font-weight: 300;
+    font-size: 1.5rem;
+    color: var(--gris-textos);
+    text-align: center;
+    margin-top: -10%;
+}
+
